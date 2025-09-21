@@ -1,0 +1,28 @@
+@model IEnumerable<EcomReturnPredictor.Models.Order>
+
+
+<h2>Orders</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Order #</th>
+            <th>Email</th>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Predicted Return</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var o in Model)
+        {
+            <tr>
+                <td>@o.OrderNumber</td>
+                <td>@o.CustomerEmail</td>
+                <td>@o.Product</td>
+                <td>@o.Price</td>
+                <td>@(o.PredictedReturn?.ToString() ?? "-")</td>
+            </tr>
+        }
+    </tbody>
+</table>
