@@ -1,9 +1,13 @@
 @model IEnumerable<EcomReturnPredictor.Models.Order>
 
-
 <h2>Orders</h2>
 
-<table class="table">
+<form asp-action="UploadCsv" asp-controller="Orders" method="post" enctype="multipart/form-data">
+    <input type="file" name="file" />
+    <button type="submit">Ladda upp CSV</button>
+</form>
+
+<table class="table mt-3">
     <thead>
         <tr>
             <th>Order #</th>

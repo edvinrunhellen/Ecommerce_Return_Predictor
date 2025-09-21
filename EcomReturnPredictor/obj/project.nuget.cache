@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "q4p2Nhdk0gI=",
+  "dgSpecHash": "5662KjQ1eGU=",
   "success": true,
   "projectFilePath": "/Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/EcomReturnPredictor.csproj",
   "expectedPackageFiles": [
+    "/Users/edvinrunhellen/.nuget/packages/csvhelper/33.1.0/csvhelper.33.1.0.nupkg.sha512",
     "/Users/edvinrunhellen/.nuget/packages/humanizer.core/2.14.1/humanizer.core.2.14.1.nupkg.sha512",
     "/Users/edvinrunhellen/.nuget/packages/microsoft.bcl.asyncinterfaces/7.0.0/microsoft.bcl.asyncinterfaces.7.0.0.nupkg.sha512",
     "/Users/edvinrunhellen/.nuget/packages/microsoft.build.framework/17.8.3/microsoft.build.framework.17.8.3.nupkg.sha512",

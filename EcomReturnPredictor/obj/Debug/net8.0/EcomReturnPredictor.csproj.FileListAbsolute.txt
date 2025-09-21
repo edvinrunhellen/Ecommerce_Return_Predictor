@@ -157,3 +157,4 @@
 /Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/obj/Debug/net8.0/EcomReturnPredictor.pdb
 /Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/obj/Debug/net8.0/EcomReturnPredictor.genruntimeconfig.cache
 /Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/obj/Debug/net8.0/ref/EcomReturnPredictor.dll
+/Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/bin/Debug/net8.0/CsvHelper.dll
