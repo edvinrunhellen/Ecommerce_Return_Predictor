@@ -1,0 +1,5 @@
+OrderNumber,CustomerEmail,Product,Price
+A1001,test1@example.com,Headphones,499.00
+A1002,test2@example.com,Laptop,12999.00
+A1003,test3@example.com,Phone Case,149.50
+A1004,test4@example.com,Monitor,1999.00

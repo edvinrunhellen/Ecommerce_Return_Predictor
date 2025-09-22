@@ -1,0 +1,24 @@
+@{
+    ViewData["Title"] = "Batch Predictions";
+}
+<h2>Batch Predictions</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Order ID</th>
+            <th>Predicted Return</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in ViewBag.BatchPredictions)
+        {
+            <tr>
+                <td>@p.Order_ID</td>
+                <td style="color:@(p.Predicted ? "red" : "green")">
+                    @(p.Predicted ? "True" : "False")
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

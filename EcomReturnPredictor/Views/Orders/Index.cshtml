@@ -2,6 +2,14 @@
 
 <h2>Orders</h2>
 
+@if (ViewBag.LastPrediction != null)
+{
+    <div class="alert alert-info">
+        Senaste prediktion: <strong>@ViewBag.LastPrediction</strong>
+        för Order_ID: <strong>@ViewBag.LastPredictedOrderId</strong>
+    </div>
+}
+
 <form asp-action="UploadCsv" asp-controller="Orders" method="post" enctype="multipart/form-data">
     <input type="file" name="file" />
     <button type="submit">Ladda upp CSV</button>
@@ -10,22 +18,32 @@
 <table class="table mt-3">
     <thead>
         <tr>
-            <th>Order #</th>
-            <th>Email</th>
+            <th>Order ID</th>
             <th>Product</th>
             <th>Price</th>
-            <th>Predicted Return</th>
+            <th>User Age</th>
+            <th>Shipping</th>
+            <th>Discount</th>
+            <th>Predict</th>
         </tr>
     </thead>
     <tbody>
         @foreach (var o in Model)
         {
             <tr>
-                <td>@o.OrderNumber</td>
-                <td>@o.CustomerEmail</td>
-                <td>@o.Product</td>
-                <td>@o.Price</td>
-                <td>@(o.PredictedReturn?.ToString() ?? "-")</td>
+                <td>@o.Order_ID</td>
+                <td>@o.Product_Category</td>
+                <td>@o.Product_Price</td>
+                <td>@o.User_Age</td>
+                <td>@o.Shipping_Method</td>
+                <td>@o.Discount_Applied</td>
+                <td>
+                    <form asp-action="Predict" asp-controller="Orders" method="post" style="display:inline">
+                        <input type="hidden" name="id" value="@o.Id" />
+                        <button type="submit">Predict</button>
+                    </form>
+
+                </td>
             </tr>
         }
     </tbody>

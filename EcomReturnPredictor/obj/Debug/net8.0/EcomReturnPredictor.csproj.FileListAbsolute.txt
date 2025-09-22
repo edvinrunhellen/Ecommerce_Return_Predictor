@@ -6,6 +6,7 @@
 /Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/bin/Debug/net8.0/EcomReturnPredictor.runtimeconfig.json
 /Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/bin/Debug/net8.0/EcomReturnPredictor.dll
 /Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/bin/Debug/net8.0/EcomReturnPredictor.pdb
+/Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/bin/Debug/net8.0/CsvHelper.dll
 /Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/bin/Debug/net8.0/Humanizer.dll
 /Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
 /Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/bin/Debug/net8.0/Microsoft.Build.Locator.dll
@@ -157,4 +158,3 @@
 /Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/obj/Debug/net8.0/EcomReturnPredictor.pdb
 /Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/obj/Debug/net8.0/EcomReturnPredictor.genruntimeconfig.cache
 /Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/obj/Debug/net8.0/ref/EcomReturnPredictor.dll
-/Users/edvinrunhellen/Documents/projekt/Ecommerce_Return_Predictor/EcomReturnPredictor/bin/Debug/net8.0/CsvHelper.dll
