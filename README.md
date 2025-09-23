@@ -6,7 +6,7 @@ The solution has two main parts:
 1. **.NET 8 MVC application** – handles CSV upload, stores data in SQLite, and displays predictions.
 2. **Python/Flask API** – loads a pre-trained scikit-learn Random Forest model and returns predictions.
 
-![Application Screenshot](docs/images/screenshot.png)
+![Application Screenshot](screenshot.png)
 
 ---
 
