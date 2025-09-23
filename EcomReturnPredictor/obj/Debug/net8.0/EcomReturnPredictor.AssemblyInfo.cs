@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EcomReturnPredictor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+806ecd283dae6081190794b9553f925c95c25c5e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a91b012b2f586fc612598f467c6dfdf9d2c9c7f5")]
 [assembly: System.Reflection.AssemblyProductAttribute("EcomReturnPredictor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EcomReturnPredictor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
