@@ -7,14 +7,7 @@ app = Flask(__name__)
 # Ladda din tränade RandomForest-modell
 model = joblib.load("return_predictor.pkl")
 
-@app.route("/predict", methods=["POST"])
-def predict():
-    try:
-        data = request.get_json(force=True)
-        app.logger.info(f"Received: {data}")
-
-        # Map keys (case-insensitive) to the exact feature names
-        key_map = {
+key_map = {
             "product_category": "Product_Category",
             "product_price": "Product_Price",
             "order_quantity": "Order_Quantity",
@@ -25,6 +18,14 @@ def predict():
             "shipping_method": "Shipping_Method",
             "discount_applied": "Discount_Applied",
         }
+
+@app.route("/predict", methods=["POST"])
+def predict():
+    try:
+        data = request.get_json(force=True)
+        app.logger.info(f"Received: {data}")
+
+       
 
         fixed = {}
         for k, v in data.items():
